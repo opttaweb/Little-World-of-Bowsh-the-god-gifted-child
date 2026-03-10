@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Little World of Bowsh</title>
+
+<!-- Favicon for tab -->
+<link rel="icon" href="1.jpg" type="image/jpeg">
+
+<style>
+body{
+  margin:0;
+  overflow:hidden;
+  font-family:"Poppins",sans-serif;
+  background:#ffc0cb; /* Soft pink */
+  color:#5c0030;
+}
+
+.page{
+  position:absolute;
+  width:100%;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  opacity:0;
+  transform:scale(1.05) translateX(80px);
+  transition:all 0.8s ease;
+}
+
+.page.active{
+  opacity:1;
+  transform:scale(1) translateX(0);
+  z-index:1;
+}
+
+.topText{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:25px;
+  animation:slideDown 1.2s ease;
+}
+
+.bottomText{
+  font-size:18px;
+  margin-top:25px;
+  max-width:700px;
+  animation:slideUp 1.2s ease;
+}
+
+.media{
+  max-width:80%;
+  max-height:60vh;
+  border-radius:18px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.25);
+  animation:zoomIn 1.4s ease;
+}
+
+video{
+  max-width:85%;
+  max-height:65vh;
+  border-radius:18px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.35);
+}
+
+.navBtn{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  padding:12px 18px;
+  background:#ffb6d5;
+  border:none;
+  border-radius:10px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,0.25);
+  transition:all 0.3s ease;
+  z-index:2;
+}
+.navBtn:hover{
+  background:#ff93c0;
+  transform:translateY(-50%) scale(1.05);
+}
+#prev{left:20px;}
+#next{right:20px;}
+
+.heart{
+  position:absolute;
+  font-size:22px;
+  color:#ff3d8b;
+  animation:float 8s linear infinite;
+  opacity:.6;
+}
+
+@keyframes slideDown{
+  from{opacity:0;transform:translateY(-60px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes slideUp{
+  from{opacity:0;transform:translateY(60px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes zoomIn{
+  from{opacity:0;transform:scale(.7);}
+  to{opacity:1;transform:scale(1);}
+}
+@keyframes float{
+  from{transform:translateY(100vh);}
+  to{transform:translateY(-10vh);}
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation Buttons -->
+<button id="prev" class="navBtn">❮ Previous</button>
+<button id="next" class="navBtn">Next ❯</button>
+
+<!-- Pages -->
+
+<!-- Page 1 -->
+<div class="page active">
+  <div class="topText">The Little World of Bowsh</div>
+  <img src="1.jpg" class="media">
+  <div class="bottomText">The God Gifted Child</div>
+</div>
+
+<!-- Page 2 -->
+<div class="page">
+  <div class="topText">Bowsh's Birth</div>
+  <img src="2.jpeg" class="media">
+  <div class="bottomText">
+    Once upon a time, a sweet baby girl named Allin Manuela, lovingly called Bowsh, was born on March 11, 2005, at James Hospital. Her father and mother were overjoyed with happiness.
+  </div>
+</div>
+
+<!-- Page 3 -->
+<div class="page">
+  <div class="topText">Excited Sister</div>
+  <img src="3.jpeg" class="media">
+  <div class="bottomText">
+    Waiting eagerly for the baby was her beautiful elder sister, who was excited to welcome her little sister into the family.
+  </div>
+</div>
+
+<!-- Page 4 -->
+<div class="page">
+  <div class="topText">Family Joy</div>
+  <img src="4.jpeg" class="media">
+  <div class="bottomText">
+    Her father and mother were overjoyed with happiness.
+  </div>
+</div>
+
+<!-- Page 5 -->
+<div class="page">
+  <div class="topText">Baptism</div>
+  <img src="5.jpeg" class="media">
+  <div class="bottomText">
+    Soon after her birth, Bowsh received baptism at CSI Church, Lekshmipuram. It was a blessed and joyful moment for the whole family.
+  </div>
+</div>
+
+<!-- Page 6 -->
+<div class="page">
+  <div class="topText">School Days</div>
+  <img src="6.jpeg" class="media">
+  <div class="bottomText">
+    As Bowsh grew up, she and her sister started going to Bethlahem Matric Higher Secondary School. Every day their grandfather lovingly picked them up from school and dropped them safely at home.
+  </div>
+</div>
+
+<!-- Page 7 -->
+<div class="page">
+  <div class="topText">After School Fun</div>
+  <img src="7.jpeg" class="media">
+  <div class="bottomText">
+    After coming home, the sisters would sit together and happily watch Dora and Bujji on television.
+  </div>
+</div>
+
+<!-- Page 8 -->
+<div class="page">
+  <div class="topText">Cute Habit</div>
+  <img src="8.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh had a funny and cute habit. She used to spread all her books across the hall and arrange them carefully. One day her mother scolded her for making a mess. After that, Bowsh started sitting under the dining table to arrange her books quietly.
+  </div>
+</div>
+
+<!-- Page 9 -->
+<div class="page">
+  <div class="topText">Sleepy Study</div>
+  <img src="9.jpeg" class="media">
+  <div class="bottomText">
+    Sometimes she would open a book to study and fall asleep while reading.
+  </div>
+</div>
+
+<!-- Page 10 -->
+<div class="page">
+  <div class="topText">Plant Mischief</div>
+  <img src="10.jpeg" class="media">
+  <div class="bottomText">
+    One day Bowsh and her sister decided to plant neem trees. As days passed, her sister’s plant grew bigger than Bowsh’s plant. Feeling a little jealous, naughty little Bowsh broke her sister’s plant.
+  </div>
+</div>
+
+<!-- Page 11 -->
+<div class="page">
+  <div class="topText">Church Together</div>
+  <img src="11.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh and her sister regularly went to church together.
+  </div>
+</div>
+
+<!-- Page 12 -->
+<div class="page">
+  <div class="topText">Cute Incident</div>
+  <img src="12.jpeg" class="media">
+  <div class="bottomText">
+    One day during the offering time, the innocent little Bowsh put her handkerchief in the offering bag and started crying. Everyone found it very cute and memorable.
+  </div>
+</div>
+
+<!-- Page 13 -->
+<div class="page">
+  <div class="topText">Active Sisters</div>
+  <img src="13.jpeg" class="media">
+  <div class="bottomText">
+    The sisters were very active in church. They danced, joined programs, and participated in many church activities.
+  </div>
+</div>
+
+<!-- Page 14 -->
+<div class="page">
+  <div class="topText">Loved by Grandparents</div>
+  <img src="14.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh was also deeply loved by her grandparents, who cared for her very much.
+  </div>
+</div>
+
+<!-- Page 15 -->
+<div class="page">
+  <div class="topText">Brotherly Fun</div>
+  <img src="15.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh also had a sweet hearted brother Bryan ❤️❤️❤️, and the two of them would fight often, especially when it came to food. Their small fights were part of their fun childhood.
+  </div>
+</div>
+
+<!-- Page 16 -->
+<div class="page">
+  <div class="topText">Trip to Kodaikanal</div>
+  <img src="16.jpeg" class="media">
+  <div class="bottomText">
+    One day the family went on a wonderful trip to Kodaikanal. They enjoyed many activities like boating, balloon shooting, and horse riding. It was a trip full of happiness and laughter.
+  </div>
+</div>
+
+<!-- Page 17 -->
+<div class="page">
+  <div class="topText">Phone Time</div>
+  <img src="17.jpeg" class="media">
+  <div class="bottomText">
+    As Bowsh grew older, she sometimes spent a lot of time watching her mobile phone.
+  </div>
+</div>
+
+<!-- Page 18 -->
+<div class="page">
+  <div class="topText">Neat Habit</div>
+  <img src="18.jpeg" class="media">
+  <div class="bottomText">
+    But she also had a good habit of cleaning the house and keeping things neat.
+  </div>
+</div>
+
+<!-- Page 19 -->
+<div class="page">
+  <div class="topText">College Friends</div>
+  <img src="19.jpeg" class="media">
+  <div class="bottomText">
+    Later, Bowsh joined Kings Engineering College. There she met two close friends named Jeffri and Seneha.
+  </div>
+</div>
+
+<!-- Page 20 -->
+<div class="page">
+  <div class="topText">Strict Principal</div>
+  <img src="20.jpeg" class="media">
+  <div class="bottomText">
+    Sometimes the principal would not give permission to go home.
+  </div>
+</div>
+
+<!-- Page 21 -->
+<div class="page">
+  <div class="topText">Train Travels</div>
+  <img src="21.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh, Jeffri, and Seneha would travel together by train to go home during leave days.
+  </div>
+</div>
+
+<!-- Page 22 -->
+<div class="page">
+  <div class="topText">Faith Grows</div>
+  <img src="22.jpeg" class="media">
+  <div class="bottomText">
+    Before joining college, Bowsh did not always pray or read the Bible regularly. But after entering college, her faith grew stronger. She started praying daily and reading the Bible sincerely.
+  </div>
+</div>
+
+<!-- Page 23 -->
+<div class="page">
+  <div class="topText">Prayer Leader</div>
+  <img src="23.jpeg" class="media">
+  <div class="bottomText">
+    Soon she became the leader of the Prayer Cell in her college, encouraging others, preaching to them, and praying regularly.
+  </div>
+</div>
+
+<!-- Page 24 -->
+<div class="page">
+  <div class="topText">Cooking Competition</div>
+  <img src="24.jpeg" class="media">
+  <div class="bottomText">
+    One day there was a college competition called “Cooking Without Fire.” Bowsh participated confidently and won the first prize, making her friends and family proud.
+  </div>
+</div>
+
+<!-- Page 25 -->
+<div class="page">
+  <div class="topText">Sister’s Wedding</div>
+  <img src="25.jpeg" class="media">
+  <div class="bottomText">
+    On June 27, 2025, Bowsh joyfully celebrated her elder sister’s wedding. It was a very happy and emotional moment for the family.
+  </div>
+</div>
+
+<!-- Page 26 -->
+<div class="page">
+  <div class="topText">Poovar Trip</div>
+  <img src="26.jpeg" class="media">
+  <div class="bottomText">
+    Bowsh went to Poovar with her family and cousins Jiana, Bryan, and Anston. They enjoyed swimming in the pool, boating, laughing together, and had dinner. It was a very happy and memorable day.
+  </div>
+</div>
+
+<!-- Page 27 -->
+<div class="page">
+  <div class="topText">Thanjavur Travels</div>
+  <img src="27.jpeg" class="media">
+  <div class="bottomText">
+    After the wedding, Bowsh and her cousins traveled by train to Thanjavur, sharing fun moments and laughter together.
+  </div>
+</div>
+
+<!-- Page 28 -->
+<div class="page">
+  <div class="topText">Bowsh's Life Story</div>
+  <img src="28.png" class="media">
+  <div class="bottomText">
+    This is the story of Bowsh – a girl whose life is filled with love, faith, family, friendship, and unforgettable moments.
+  </div>
+</div>
+
+<!-- Page 29 Video -->
+<div class="page">
+  <div class="topText">Special Video 🎬</div>
+  <video src="video.mp4" controls></video>
+  <div class="bottomText">
+    Press play to watch the special video message. Happy Birthday Bowsh!
+  </div>
+</div>
+
+<script>
+let pages=document.querySelectorAll(".page");
+let index=0;
+
+function showPage(i){
+  pages[index].classList.remove("active");
+  index=(i+pages.length)%pages.length;
+  pages[index].classList.add("active");
+}
+
+// Navigation buttons
+document.getElementById("next").onclick=()=>showPage(index+1);
+document.getElementById("prev").onclick=()=>showPage(index-1);
+
+// Swipe support
+let startX=0;
+document.addEventListener("touchstart",e=>startX=e.touches[0].clientX);
+document.addEventListener("touchend",e=>{
+  let endX=e.changedTouches[0].clientX;
+  if(startX-endX>50) showPage(index+1);
+  if(endX-startX>50) showPage(index-1);
+});
+
+// Floating hearts
+setInterval(()=>{
+  let h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="❤";
+  h.style.left=Math.random()*100+"%";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),8000);
+},600);
+</script>
+
+</body>
+</html>
